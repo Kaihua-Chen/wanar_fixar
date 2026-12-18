@@ -69,8 +69,11 @@ sup{font-size:.62em;line-height:0}
 /* ---------- hero ---------- */
 .hero{padding-block:56px 28px}
 .eyebrow{font:500 12px/1.3 var(--mono);text-transform:uppercase;letter-spacing:.09em;color:var(--ink-3);margin:0 0 14px}
-h1{font:500 clamp(32px,4.4vw,50px)/1.08 var(--display);letter-spacing:-.012em;margin:0;max-width:1000px;text-wrap:balance;color:var(--ink)}
-.authors{list-style:none;margin:26px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font:500 17px/1.4 var(--sans)}
+h1{font:500 clamp(32px,4.4vw,50px)/1.08 var(--display);letter-spacing:-.012em;margin:0;max-width:1080px;text-wrap:balance;color:var(--ink)}
+.hero .eyebrow,.hero h1,.hero .tldr{text-align:center;margin-inline:auto;text-wrap:balance}
+.hero .authors,.hero .affils,.hero .links{justify-content:center}
+.venue{margin:16px 0 0;text-align:center;font:600 clamp(22px,2vw,26px)/1.2 var(--sans);letter-spacing:.025em;color:#c51d28}
+.authors{list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:6px 22px;font:500 17px/1.4 var(--sans)}
 .authors a{color:var(--ink);border-bottom:1px solid var(--rule)}
 .authors a:hover{text-decoration:none;border-bottom-color:var(--ink)}
 .authors sup{color:var(--ink-3);margin-left:1px}
